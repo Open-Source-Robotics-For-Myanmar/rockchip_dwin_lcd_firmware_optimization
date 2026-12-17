@@ -1,0 +1,4 @@
+extracted_files/*
+!extracted_files/howtoextract_files.md
+
+update.img
